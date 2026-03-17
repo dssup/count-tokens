@@ -8,6 +8,12 @@ A CLI tool to count tokens in text for different LLM models using Hugging Face t
 pip install -r requirements.txt
 ```
 
+If you encounter a "externally-managed-environment" error, use:
+
+```bash
+pip install -r requirements.txt --break-system-packages
+```
+
 ## Usage
 
 ```bash
