@@ -5,7 +5,7 @@ A CLI tool to count tokens in text for different LLM models using Hugging Face t
 ## Installation
 
 ```bash
-pip install tokenizers
+pip install -r requirements.txt
 ```
 
 ## Usage
