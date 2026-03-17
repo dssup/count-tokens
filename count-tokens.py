@@ -3,8 +3,9 @@ import sys
 import argparse
 from tokenizers import Tokenizer
 
-defaultModel = "gpt2"
+DEFAULT_MODEL = "gpt2"
 
+# A curated list of available models
 MODELS = [
     "gpt2",
     "gpt2-medium",
@@ -60,8 +61,8 @@ def main():
     parser.add_argument(
         "--model",
         type=str,
-        default=defaultModel,
-        help="Tokenizer model to use (default: "+defaultModel+"). Examples: "+defaultModel+", bert-base-uncased, t5-base"
+        default=DEFAULT_MODEL,
+        help="Tokenizer model to use (default: "+DEFAULT_MODEL+"). Examples: "+DEFAULT_MODEL+", bert-base-uncased, t5-base"
     )
     parser.add_argument(
         "--list-models",
