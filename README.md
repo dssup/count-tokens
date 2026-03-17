@@ -23,8 +23,9 @@ echo "Hello, world!" | python count-tokens.py
 # Use a specific model
 echo "Hello, world!" | python count-tokens.py --model bert-base-uncased
 
-# Read from a file
-python count-tokens.py --file input.txt
+# Read from one or more files
+python count-tokens.py input.txt
+python count-tokens.py file1.txt file2.txt
 
 # List available models
 python count-tokens.py --list-models
@@ -34,4 +35,4 @@ python count-tokens.py --list-models
 
 - `--model MODEL` - Tokenizer model to use (default: gpt2)
 - `--list-models` - List all available models
-- `--file FILE` - Read text from file instead of stdin
+- `files` - One or more files to tokenize (optional, reads from stdin if not provided)
