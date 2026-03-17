@@ -63,8 +63,6 @@ python -m pytest tests/test_file.py::test_function_name
 
 ### General
 - Python 3, use Python 3 syntax (type hints, f-strings)
-- Keep functions small and focused
-- No unnecessary comments - code should be self-documenting
 
 ### Imports
 - Standard library first, then third-party
